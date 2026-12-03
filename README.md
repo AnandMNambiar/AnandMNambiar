@@ -6,10 +6,8 @@
 - 💡 <em><em>I'm Anand, an AI/ML Engineer based in Bengaluru, India.
 
 - I design and build whatever I can imagine.
-  
-  If and idea pops up in my head, chances are i'll build it and ship it.
-
-   My main tech stack is Python, TensorFlow, PyTorch, Scikit-learn, LangChain and PySpark. My favourite tools are VS Code, Jupyter Notebook, GitHub and                Google Colab.
+- If and idea pops up in my head, chances are i'll build it and ship it.
+- My main tech stack is Python, TensorFlow, PyTorch, Scikit-learn, LangChain and PySpark. My favourite tools are VS Code, Jupyter Notebook, GitHub and                Google Colab.
 </em></em>
 
 ## 📊 GitHub Stats & Trophies
