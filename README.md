@@ -15,13 +15,9 @@
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anandmnambiar&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Contributions" />
-  <img src="https://www.gitskins.com/api/section/stack?username=anandmnambiar&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/stats?username=anandmnambiar&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=anandmnambiar&theme=github-dark&mode=dark&langs_count=3" alt="Top 3 Languages" width="49%" />
 </p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=anandmnambiar&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=anandmnambiar&theme=github-dark&mode=dark" alt="Anand M Nambiar's GitHub Trophies" />
