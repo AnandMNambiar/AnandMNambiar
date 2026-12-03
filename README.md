@@ -13,17 +13,20 @@
 </em></em>
 
 ## 📊 GitHub Stats & Trophies
+
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anandmnambiar"><img src="https://www.gitskins.com/api/section/stats?username=anandmnambiar&theme=github-dark&mode=dark" alt="anandmnambiar's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=anandmnambiar&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anandmnambiar's GitHub Streak"  />
+  <img src="https://streak-stats.demolab.com/?user=anandmnambiar&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Contributions" />
+  <img src="https://www.gitskins.com/api/section/stack?username=anandmnambiar&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=anandmnambiar&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=anandmnambiar&theme=github-dark&mode=dark" alt="Anand M Nambiar's GitHub Trophies" />
 </p>
+
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anandmnambiar&theme=github-dark&mode=dark" alt="anandmnambiar's Activity Graph" />
 </p>
